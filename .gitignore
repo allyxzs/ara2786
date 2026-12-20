@@ -1,0 +1,19 @@
+# ARA 2786 — Field Biologist · Bats (local-first static agent)
+node_modules/
+.npm/
+
+# Local survey exports and backups — never commit private field data or permit details
+*.local.json
+exports/
+backups/
+recordings/
+
+*.log
+.cache/
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*~
